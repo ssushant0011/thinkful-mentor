@@ -1,9 +1,9 @@
 librosa==0.3.0
-Flask==0.10.1
-Jinja2==2.7.2
+Flask==2.2.5
+Jinja2==3.1.6
 MarkupSafe==0.21
 SQLAlchemy==0.9.4
-Werkzeug==0.9.4
+Werkzeug==3.1.5
 argparse==1.2.1
 itsdangerous==0.24
 jsonschema==2.3.0
